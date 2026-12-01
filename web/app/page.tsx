@@ -1,4 +1,20 @@
 import Estimator from "@/components/Estimator";
+import { site } from "@/lib/site";
+
+// Structured data so search engines know this is a free web app, not an article.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: site.name,
+  url: site.url,
+  description: site.description,
+  applicationCategory: "UtilitiesApplication",
+  operatingSystem: "Any",
+  inLanguage: ["en-IN", "hi-IN"],
+  areaServed: { "@type": "City", name: "Bhopal" },
+  offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+  publisher: { "@type": "Organization", name: site.org },
+};
 
 function Dabba() {
   return (
@@ -12,16 +28,19 @@ function Dabba() {
 
 export default function Home() {
   return (
-    <Estimator
-      brand={
-        <div className="brand">
-          <Dabba />
-          <div>
-            <h1>Tiffin relay estimator</h1>
-            <p>Bhopal Dabba Relay Union. When will lunch reach the desk?</p>
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <Estimator
+        brand={
+          <div className="brand">
+            <Dabba />
+            <div>
+              <h1>Tiffin relay estimator</h1>
+              <p>Bhopal Dabba Relay Union. When will lunch reach the desk?</p>
+            </div>
           </div>
-        </div>
-      }
-    />
+        }
+      />
+    </>
   );
 }

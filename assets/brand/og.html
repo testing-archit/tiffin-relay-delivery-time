@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Source for web/app/opengraph-image.png and twitter-image.png. Render at 1200x630, e.g.
+     chrome --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=8000 --screenshot=og.png og.html -->
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;900&family=Atkinson+Hyperlegible+Next:wght@400;700&family=Tiro+Devanagari+Hindi&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+body{background:#DDE3E6;background-image:radial-gradient(circle at 1px 1px,rgba(28,40,48,.09) 1px,transparent 0);background-size:22px 22px;
+ font-family:"Atkinson Hyperlegible Next",sans-serif;color:#1C2830;display:grid;grid-template-columns:1fr 480px;gap:48px;padding:60px 72px 76px;position:relative}
+.bar{position:absolute;left:0;right:0;bottom:0;height:14px;background:#F2B705}
+.left{display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:18px;font-size:24px;color:#55656F;font-weight:700}
+.brand img{width:64px;height:64px}
+h1{font:900 96px/.9 "Big Shoulders";letter-spacing:.01em;margin:36px 0 22px;text-transform:uppercase}
+p{font-size:27px;line-height:1.35;margin:0;max-width:560px}
+.langs{margin-top:auto;display:flex;gap:12px;font-size:21px}
+.langs span{background:#F4F6F7;border:2px solid #C3CDD2;border-radius:999px;padding:6px 16px}
+.hi{font-family:"Tiro Devanagari Hindi"}
+.board{align-self:center;background:#1C2830;color:#fff;border-radius:26px;padding:40px 40px 34px}
+.when{color:#B9C6CD;font-size:25px;margin:0}
+.clock{font:900 150px/.9 "Big Shoulders";margin:10px 0 8px;font-variant-numeric:tabular-nums}
+.clock small{font-size:.36em;font-weight:700;margin-left:.1em}
+.mins{font-size:25px;margin:0}.mins b{color:#F2B705}
+.route{margin-top:28px;display:flex;align-items:center;gap:0}
+.route i{width:18px;height:18px;border-radius:50%;background:#F2B705;flex:none}
+.route s{flex:1;height:4px;background:repeating-linear-gradient(90deg,#B9C6CD 0 10px,transparent 10px 18px)}
+.legend{display:flex;justify-content:space-between;color:#B9C6CD;font-size:19px;margin-top:8px}
+.url{position:absolute;right:72px;bottom:36px;font-size:21px;font-weight:700;color:#55656F}
+</style></head><body>
+<div class="left">
+  <div class="brand"><img src="icon.svg" alt="">Bhopal Dabba Relay Union</div>
+  <h1>Tiffin relay<br>estimator</h1>
+  <p>When will lunch reach the desk? Delivery-time estimates for tiffin relay batches across Bhopal.</p>
+  <div class="langs"><span>English</span><span>Hinglish</span><span class="hi">हिन्दी</span></div>
+</div>
+<div class="board">
+  <p class="when">Lunch reaches the desk at</p>
+  <p class="clock">12:48<small>PM</small></p>
+  <p class="mins">about <b>78 min</b> after pickup</p>
+  <div class="route"><i></i><s></s><i></i><s></s><i></i><s></s><i></i></div>
+  <div class="legend"><span>Kitchen</span><span>Relay</span><span>Station</span><span>Desk</span></div>
+</div>
+<div class="url">tiffin.architgupta.tech</div>
+<div class="bar"></div>
+</body></html>
