@@ -1,5 +1,5 @@
 # MP098 web UI  ->  docker build -t mp098-web:1.0 web/
-FROM node:24-slim AS build
+FROM node:26-slim AS build
 WORKDIR /web
 ENV NEXT_TELEMETRY_DISABLED=1
 COPY package.json package-lock.json ./
@@ -7,7 +7,7 @@ RUN npm ci --no-audit --no-fund
 COPY . .
 RUN npm run build
 
-FROM node:24-slim
+FROM node:26-slim
 ARG GIT_SHA=dev
 LABEL org.opencontainers.image.source="https://github.com/testing-archit/tiffin-relay-delivery-time" \
       org.opencontainers.image.title="mp098-web" \
